@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe PRD"
+  short_description: "Turn an idea into a practical MVP PRD"
+  default_prompt: "Use $vibe-prd to turn this idea into a scoped MVP PRD with clear acceptance criteria."

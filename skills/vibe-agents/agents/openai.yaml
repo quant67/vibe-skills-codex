@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Agents"
+  short_description: "Generate Codex-first project instructions"
+  default_prompt: "Use $vibe-agents to generate a Codex-first AGENTS.md and any supporting instruction files."

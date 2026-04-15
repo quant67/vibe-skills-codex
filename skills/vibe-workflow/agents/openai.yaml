@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Workflow"
+  short_description: "Route the project to the next MVP step"
+  default_prompt: "Use $vibe-workflow to inspect this repo, decide whether product context is sufficient, and either ask the next discovery question or continue with the next artifact."

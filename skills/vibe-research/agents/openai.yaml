@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Research"
+  short_description: "Research and validate an MVP idea"
+  default_prompt: "Use $vibe-research to validate this app idea, compare competitors, and write a research brief."

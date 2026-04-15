@@ -1,0 +1,7 @@
+interface:
+  display_name: "Vibe Iterate"
+  short_description: "Run post-MVP feature iteration in Codex"
+  default_prompt: "Use $vibe-iterate to scope the next post-MVP iteration, collect any missing iteration context from me, update AGENTS.md, and prepare the next build slice."
+
+policy:
+  allow_implicit_invocation: false

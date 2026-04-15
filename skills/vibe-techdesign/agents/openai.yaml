@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Tech Design"
+  short_description: "Turn the PRD into a build plan and stack"
+  default_prompt: "Use $vibe-techdesign to convert this PRD into a practical technical design and build plan."
